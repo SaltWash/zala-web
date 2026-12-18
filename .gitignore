@@ -1,0 +1,10 @@
+# Raw WhatsApp source archives and videos (site serves optimized WebP from assets/img/)
+zala/
+
+# Local verification artifacts and screenshots
+.taste-skill/
+shots/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

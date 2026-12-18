@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="id" data-type="service" data-radius="sharp" data-buttons="arrow">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zala Priority: Konveksi dan tailor busana di Serang</title>
+<meta name="description" content="Atelier konveksi dan tailor busana di Kepuren, Walantaka, Serang. Jahit custom satuan, seragam kerja, dan produksi makloon label mitra binaan CSR PLN UID Banten.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zala Priority: Konveksi dan tailor busana di Serang">
+<meta property="og:description" content="Jahit custom satuan, seragam kerja instansi, hingga produksi makloon label dari Kepuren, Walantaka, Serang.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f6f1ea">
+<!-- <link rel="canonical" href="https://[the client's domain]/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wdth,wght@75..100,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #f6f1ea;
+  --p-surface: #eae2d8;
+  --p-ink: #241a1c;
+  --p-muted: #655b5a;
+  --p-accent: #7c2231;
+  --p-accent-ink: #f6f1ea;
+  --p-action: #7c2231;
+  --p-action-ink: #f6f1ea;
+
+  /* Dark contrasting brand band: hanya untuk section #portofolio */
+  --p-inv-bg: #241a1c;
+  --p-inv-surface: #322629;
+  --p-inv-ink: #f6f1ea;
+  --p-inv-muted: #c8bcb6;
+  --p-inv-accent: #d4a66a;
+  --p-inv-accent-ink: #241a1c;
+  --p-inv-action: #f6f1ea;
+  --p-inv-action-ink: #241a1c;
+
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.012em;
+  --display-tracking-xl: -0.016em;
+  --ly-scale: 1.14;
+}
+h1 em, h2 em { font-style: italic; color: var(--p-accent); }
+#portofolio h2 em { color: #e2be8a; }
+/* Hero split: teks kiri (span-6), potret atelier kanan (span-5 start-8), proof strip di bawah fold */
+.hero--split > .wrap { row-gap: var(--s-5); }
+.hero--split .hero__kicker { color: var(--p-accent); }
+.hero--split h1 { font-size: clamp(40px, calc(2.4vw + 34px), 72px); letter-spacing: var(--display-tracking-xl); }
+.hero--split .hero__text { min-width: 0; }
+.hero--split .hero__lead { max-width: 44ch; }
+.hero--split .hero__media { border-radius: 0; min-height: 0; }
+.hero--split .hero__media img { object-position: 50% 32%; }
+.hero__facts--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.hero__facts--3 > div { grid-column: auto; }
+.hero__facts--3 dd { max-width: 34ch; }
+.hero__facts { border-top-color: color-mix(in oklab, #a89385 55%, transparent); }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .hero--split .hero__media { margin-top: var(--s-5); }
+  .hero__facts { padding-top: var(--s-4); }
+}
+@media (max-width: 639px) {
+  .hero--split > .wrap { row-gap: var(--s-3); }
+  .hero--split h1 { font-size: 40px; }
+  .hero--split .hero__text > * + * { margin-top: var(--s-3); }
+  .hero--split .hero__text > .btn-row { margin-top: var(--s-4); }
+  .hero--split .hero__media { min-height: 170px; margin-top: var(--s-3); }
+  .hero__facts--3 { grid-template-columns: 1fr; row-gap: var(--s-1); padding-top: var(--s-2); }
+  .hero__facts--3 > div { display: flex; gap: var(--s-3); align-items: baseline; justify-content: space-between; }
+  .hero__facts--3 dd { text-align: right; }
+}
+/* Layanan: portrait batik sage di kiri, tiga jalur bernomor di kanan */
+.lay-photo { margin: 0; border-radius: 0; overflow: hidden; height: min(560px, var(--ly-fit)); background: var(--surface); }
+.lay-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 46%; }
+.lay-grid .lay-text, .lay-grid .lay-photo { min-width: 0; }
+@media (min-width: 1024px) {
+  .lay-grid .lay-photo { grid-column: 1 / span 5; grid-row: 1; }
+  .lay-grid .lay-text { grid-column: 7 / span 6; grid-row: 1; }
+}
+.steps-n > li { display: block; position: relative; padding-block: var(--s-4); }
+.steps-n > li:last-child { border-bottom: 0; }
+.steps-n .rows__n { display: block; font: 400 var(--t-h3)/1 var(--font-display); color: var(--p-accent); letter-spacing: var(--display-tracking); margin-bottom: var(--s-1); }
+.steps-n .rows__name { display: block; font: 500 var(--t-lead)/1.3 var(--font-text); letter-spacing: 0; padding-right: 110px; }
+.steps-n .rows__value { position: absolute; right: 0; top: var(--s-4); display: block; color: var(--muted); font-size: var(--t-small); text-align: right; white-space: nowrap; }
+.steps-n > li > p { margin-top: var(--s-1); color: var(--ink); max-width: 56ch; }
+#layanan .section-head { margin-bottom: var(--s-5); }
+/* Portofolio: satu-satunya band gelap, mozaik asimetris 5/4/3 */
+#portofolio .section-head { margin-bottom: var(--s-5); }
+#portofolio .section-head p { color: var(--p-inv-muted); }
+.look-grid {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 3fr);
+  gap: var(--s-4); height: 540px;
+}
+.look-tile { margin: 0; border-radius: 0; overflow: hidden; background: var(--p-inv-surface); min-height: 0; }
+.look-tile img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.look-a img { object-position: 50% 35%; }
+.look-b img { object-position: 50% 32%; }
+.look-col { display: grid; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; min-height: 0; }
+.look-c img { object-position: 50% 22%; }
+.look-d img { object-position: 50% 30%; }
+/* Workshop: spread judul-teks, lalu diptych workshop-rolls (7) + workshop-stacks (5) */
+#workshop .section-head { margin-bottom: 0; }
+.ws-lead { color: var(--ink); }
+.ws-lead.mo-wh__text { font-family: var(--font-text); font-weight: 400; font-size: var(--t-lead); line-height: 1.45; letter-spacing: 0; max-width: none; text-wrap: pretty; }
+.ws-diptych { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--s-4); align-items: stretch; margin-top: var(--s-6); }
+.ws-photo { margin: 0; overflow: hidden; border-radius: 0; min-height: 0; background: var(--surface); }
+.ws-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ws-main { aspect-ratio: 16 / 10; }
+.ws-main img { object-position: 50% 45%; }
+.ws-side img { object-position: 50% 55%; }
+/* Tanya: langkah singkat kiri, accordion native details/summary kanan */
+#tanya .section-head { margin-bottom: var(--s-5); }
+.steps-mini { display: grid; gap: var(--s-3); margin: var(--s-5) 0 var(--s-6); }
+.steps-mini li { display: flex; align-items: baseline; gap: var(--s-3); font: 500 var(--t-body)/1.4 var(--font-text); }
+.steps-mini span { font: 400 var(--t-h3)/1 var(--font-display); color: var(--p-accent); min-width: 1.7ch; }
+.acc__item { border-bottom: 1px solid var(--line); }
+.acc__item summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--s-5);
+  padding: var(--s-4) 0; cursor: pointer; list-style: none;
+  font: 500 var(--t-lead)/1.35 var(--font-text); letter-spacing: 0; color: var(--ink);
+}
+.acc__item summary::-webkit-details-marker { display: none; }
+.acc__item summary:focus-visible { outline: 2px solid var(--p-accent); outline-offset: 4px; border-radius: 2px; }
+.acc__plus { position: relative; flex: none; width: 18px; height: 18px; color: var(--p-accent); }
+.acc__plus::before, .acc__plus::after {
+  content: ""; position: absolute; left: 0; top: 50%; width: 18px; height: 1.5px; background: currentColor;
+  transform: translateY(-50%); transition: transform .25s ease, opacity .25s ease;
+}
+.acc__plus::after { transform: translateY(-50%) rotate(90deg); }
+.acc__item[open] .acc__plus::after { transform: translateY(-50%) rotate(0deg); opacity: 0; }
+.acc__body { padding: 0 0 var(--s-5); max-width: 58ch; }
+.acc__body p { color: var(--ink); }
+/* Permintaan: panel form linen, sudut tajam, border taupe */
+.form-panel { background: var(--p-surface); border: 1px solid #d5cabd; border-radius: 0; padding: var(--s-8); }
+.visit-line { display: flex; align-items: center; gap: var(--s-2); }
+.visit-line svg { flex: none; color: var(--p-accent); }
+.link--plain::after { content: none; display: none; }
+.contact-list { display: grid; gap: var(--s-3); margin: 0; padding: 0; list-style: none; }
+.contact-list > li { display: grid; gap: 2px; padding-top: var(--s-3); }
+.contact-list > li:first-child { padding-top: 0; }
+.contact-list__label { font: 500 var(--t-small)/1.4 var(--font-text); letter-spacing: 0.04em; text-transform: uppercase; color: var(--p-accent); }
+.contact-list__row { display: inline-flex; align-items: center; gap: var(--s-2); }
+.contact-list__row svg { flex: none; width: 18px; height: 18px; color: var(--p-accent); }
+.contact-list .visit__address { font-size: 18px; line-height: 28px; }
+.contact-list > li.contact-list__map { display: flex; align-items: center; gap: var(--s-2); }
+.contact-list__map svg { flex: none; color: var(--p-accent); }
+.field__hint { font: 400 var(--t-small)/1.45 var(--font-text); color: var(--muted); }
+/* Closing: foto lebar / phone art-directed, footer tautan tiga kolom */
+.close__media > picture { position: absolute; inset: 0; }
+.close__media > picture > img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 50% 48%; }
+.footer.closing .closing__links .footer__col { grid-column: auto / span 4; }
+.m-zoom:hover img { transform: scale(1.025); }
+@media (min-width: 1280px) {
+  .acc__item summary { padding: var(--s-5) 0; }
+  .acc__body { padding-bottom: var(--s-6); }
+  .form-panel { padding: var(--s-9); }
+  .form { gap: var(--s-5); }
+  .field textarea { min-height: 180px; }
+  #permintaan .stack-5 { gap: var(--s-6); }
+}
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .look-grid { height: clamp(330px, 44vh, 450px); }
+  #workshop .ws-diptych { margin-top: var(--s-5); }
+  #tanya .acc__item summary { padding-block: var(--s-5); }
+  #tanya .acc__body { padding-bottom: var(--s-7); }
+}
+@media (max-width: 1023px) {
+  .lay-grid { row-gap: var(--s-6); }
+  .lay-photo { height: auto; aspect-ratio: 2.2 / 1; }
+  .look-grid { height: clamp(330px, 40vh, 460px); }
+  .ws-diptych { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: var(--s-5); }
+  .ws-main { aspect-ratio: 2 / 1; }
+  .ws-side { height: 230px; }
+  .form-panel { background: none; border: 0; padding: 0; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  #tanya .acc__item summary { padding-block: var(--s-6); }
+  #tanya .acc__body { padding-bottom: var(--s-6); }
+  #tanya .steps-mini { margin: var(--s-6) 0 var(--s-7); gap: var(--s-4); }
+  #permintaan .wrap { row-gap: var(--s-7); }
+  #permintaan .stack-5 { gap: var(--s-6); }
+  #permintaan .section-head { margin-bottom: var(--s-6); }
+  #permintaan .form { gap: var(--s-5); }
+  #permintaan .field { gap: var(--s-3); }
+  #permintaan .field textarea { min-height: 250px; }
+}
+@media (max-width: 639px) {
+  #permintaan .field--select { grid-column: 1 / -1; }
+  .lay-grid { gap: var(--s-4); }
+  .lay-photo { aspect-ratio: 2.8 / 1; }
+  #layanan .section-head { margin-bottom: var(--s-2); }
+  .steps-n > li { padding-block: var(--s-3); }
+  .steps-n .rows__n { font-size: var(--t-lead); }
+  .steps-n .rows__name { padding-right: 0; }
+  .steps-n .rows__value { position: static; display: block; text-align: left; margin-top: 2px; }
+  .look-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; height: auto; }
+  .look-tile { aspect-ratio: 3 / 4; }
+  .look-col { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: none; gap: 10px; }
+  .look-col .look-tile { aspect-ratio: 3 / 4; }
+  .ws-diptych { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: var(--s-4); }
+  .ws-main { aspect-ratio: 16 / 9; }
+  .ws-side { height: 165px; max-height: none; }
+  .form { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); }
+  .field textarea { min-height: 64px; }
+  #permintaan .section-head { margin-bottom: var(--s-3); }
+  .stack-5 { gap: var(--s-3); }
+  .acc__item summary { padding: var(--s-3) 0; font-size: var(--t-body); }
+  .acc__body { padding-bottom: var(--s-3); }
+  .footer.closing .closing__links .footer__col { grid-column: auto / span 6; }
+}
+@media (max-width: 359px) {
+  .nav:not(.is-open) .nav__actions { display: none; }
+  .hero--split h1 { font-size: 36px; }
+  .lay-photo { aspect-ratio: 4 / 5; }
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+</head>
+<body>
+<!-- type: service
+     deal: design spec v3 CrabKing — palette brand plaster-rose (bg #f6f1ea, surface #eae2d8, ink #241a1c, accent #7c2231) + one dark brand band #241a1c only on #portofolio; type instrument-serif (Instrument Serif + Instrument Sans); radius sharp; buttons arrow; nav-centre; close-photo; mark ring.
+     sections:
+       header.nav.nav--centre
+       main
+         section.hero.hero--split (1) — eyebrow, 2-line h1, lead/CTA left; portrait hero-atelier-batik right; 3-fact proof strip under the fold
+         section#layanan.ground-surface (1) — portrait layanan-garment + 3 numbered service rows
+         section#portofolio.ground-inverse (1, picture-develops) — dark lookbook 5/4/3 asymmetric grid
+         section#workshop (1, word-highlight) — story spread + 7/5 diptych workshop-rolls & workshop-stacks
+         section#tanya.ground-surface (1) — alur kerja 01-03 + 5 native details/summary accordion
+         section#permintaan (1) — kontak resmi & workshop + formulir pesanan WhatsApp
+       footer.closing (close-photo) — close-atelier photo band + 3-column links + legal
+-->
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Lewati ke konten</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Zala Priority</a>
+    <nav class="nav__links" aria-label="Navigasi utama">
+      <div class="nav__item"><a class="nav__link" href="#layanan">Layanan</a></div>
+      <div class="nav__item"><a class="nav__link" href="#portofolio">Portofolio</a></div>
+      <div class="nav__item"><a class="nav__link" href="#workshop">Workshop</a></div>
+      <div class="nav__item"><a class="nav__link" href="#tanya">Tanya Jawab</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#permintaan">Kirim permintaan</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Buka menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text grid hero__grid">
+        <div class="hero__text span-6">
+          <p class="t-label hero__kicker">Atelier Konveksi &amp; Tailor · Walantaka, Serang</p>
+          <h1 id="hero-h">Konveksi &amp; <em>tailor</em><br>busana di Serang</h1>
+          <p class="hero__lead">Jahit custom satuan, seragam kerja instansi, hingga produksi makloon label dari Kepuren, Walantaka. Mitra binaan CSR PLN UID Banten.</p>
+          <div class="btn-row"><a class="btn btn--primary" href="#permintaan">Kirim permintaan</a><a class="btn btn--secondary" href="#portofolio">Lihat portofolio</a></div>
+        </div>
+        <div class="hero__media span-5 start-8 m-zoom"><img src="assets/img/hero-atelier-batik.webp" srcset="assets/img/hero-atelier-batik-sm.webp 480w, assets/img/hero-atelier-batik.webp 900w" sizes="(max-width: 639px) 342px, (max-width: 1023px) 724px, 540px" alt="Setelan batik sage olive tergantung di rak kuningan dengan tirai beludru gelap" width="900" height="1125" fetchpriority="high"></div>
+      </div>
+      <dl class="hero__facts hero__facts--3">
+        <div><dt>Skala</dt><dd>Satuan hingga partai</dd></div>
+        <div><dt>Produksi label</dt><dd>Bayu Tailor, Zaki Collection, Laila Boutiq</dd></div>
+        <div><dt>Kemitraan</dt><dd>Mitra binaan CSR PLN UID Banten</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="layanan" aria-labelledby="layanan-h">
+    <div class="wrap grid grid--middle lay-grid">
+      <div class="span-6 start-7 lay-text">
+        <div class="section-head">
+          <h2 id="layanan-h">Tiga jalur pengerjaan, <em>satu standar jahit.</em></h2>
+        </div>
+        <ol class="rows steps-n">
+          <li><span class="rows__n">01</span><span class="rows__name">Jahit Custom Satuan</span><span class="rows__value">Tailor</span><p>Potong pola dan jahit mengikuti ukuran badan untuk kebaya, gamis, batik, dan setelan acara.</p></li>
+          <li><span class="rows__n">02</span><span class="rows__name">Konveksi Seragam &amp; Partai</span><span class="rows__value">Konveksi</span><p>Seragam kerja instansi, perusahaan, komunitas, dan sarimbit keluarga dengan kontrol kualitas per potong.</p></li>
+          <li><span class="rows__n">03</span><span class="rows__name">Produksi Makloon Label</span><span class="rows__value">Kemitraan</span><p>Produksi berkelanjutan untuk merek sendiri; dipercaya Bayu Tailor, Zaki Collection, dan Laila Boutiq.</p></li>
+        </ol>
+      </div>
+      <div class="lay-photo span-5 m-zoom"><img src="assets/img/layanan-garment.webp" srcset="assets/img/layanan-garment-sm.webp 480w, assets/img/layanan-garment.webp 900w" sizes="(max-width: 639px) 342px, (max-width: 1023px) 674px, 520px" alt="Setelan piyama motif pita merah muda di atas karpet putih dengan bunga pink" width="900" height="1200" loading="lazy" decoding="async"></div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="portofolio" aria-labelledby="portofolio-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="section-head span-6">
+          <h2 id="portofolio-h">Hasil jahit <em>dari workshop.</em></h2>
+        </div>
+        <p class="span-5 start-8">Batik sarimbit, kebaya payet, setelan keluarga, dan koleksi butik yang dikerjakan langsung oleh penjahit kami di Serang.</p>
+      </div>
+      <div class="look-grid">
+        <div class="look-tile look-a m-zoom" data-moment="picture-develops"><img src="assets/img/lookbook-batik-hitam.webp" srcset="assets/img/lookbook-batik-hitam-sm.webp 320w, assets/img/lookbook-batik-hitam.webp 960w" sizes="(max-width: 639px) 166px, (max-width: 1023px) 34vw, 520px" alt="Setelan batik hitam dan gading tergantung di rak kuningan dengan tirai beludru gelap" width="960" height="1280" loading="lazy" decoding="async"></div>
+        <div class="look-tile look-b m-zoom"><img src="assets/img/lookbook-blush-setelan.webp" srcset="assets/img/lookbook-blush-setelan-sm.webp 320w, assets/img/lookbook-blush-setelan.webp 900w" sizes="(max-width: 639px) 166px, (max-width: 1023px) 34vw, 430px" alt="Setelan busana blush floral dengan lengan ruffle di ruangan cream bermolding klasik" width="900" height="1200" loading="lazy" decoding="async"></div>
+        <div class="look-col">
+          <div class="look-tile look-c m-zoom"><img src="assets/img/lookbook-kebaya-keluarga.webp" srcset="assets/img/lookbook-kebaya-keluarga-sm.webp 320w, assets/img/lookbook-kebaya-keluarga-md.webp 600w, assets/img/lookbook-kebaya-keluarga.webp 900w" sizes="(max-width: 639px) 166px, (max-width: 1023px) 34vw, 312px" alt="Empat perempuan memakai setelan kebaya dusty-rose di halaman rumah" width="900" height="1125" loading="lazy" decoding="async"></div>
+          <div class="look-tile look-d m-zoom"><img src="assets/img/lookbook-kebaya-payet.webp" srcset="assets/img/lookbook-kebaya-payet-sm.webp 240w, assets/img/lookbook-kebaya-payet.webp 402w" sizes="(max-width: 639px) 166px, 300px" alt="Tiga perempuan memakai kebaya payet warna cokelat, merah muda, dan marun" width="402" height="432" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="workshop" aria-labelledby="workshop-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="section-head span-5">
+          <h2 id="workshop-h">Dari usaha jahit kecil <em>ke lini produksi Serang.</em></h2>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <p class="mo-wh__text ws-lead" data-moment="word-highlight">Dikelola Ibu Sutihat di Kepuren, Walantaka, Serang, Zala Priority tumbuh dari usaha jahit rumahan menjadi <strong>mitra binaan</strong> CSR PLN UID Banten.</p>
+          <p>Pengadaan bahan gulungan, pemotongan pola, penjahitan, hingga pengecekan akhir dikerjakan tim penjahit lokal di satu atap. Workshop terdaftar di Google Maps sebagai Sukalila Serang Konveksi.</p>
+        </div>
+      </div>
+      <div class="ws-diptych">
+        <div class="ws-photo ws-main m-zoom"><img src="assets/img/workshop-rolls.webp" srcset="assets/img/workshop-rolls-sm.webp 640w, assets/img/workshop-rolls.webp 1400w" sizes="(max-width: 639px) 342px, (max-width: 1023px) 674px, 730px" alt="Dua pekerja menurunkan gulungan kain cream dari truk A 8355 VD ke gerobak di depan rumah jahit" width="1400" height="875" loading="lazy" decoding="async"></div>
+        <div class="ws-photo ws-side m-zoom"><img src="assets/img/workshop-stacks.webp" srcset="assets/img/workshop-stacks-sm.webp 640w, assets/img/workshop-stacks.webp 1000w" sizes="(max-width: 639px) 342px, (max-width: 1023px) 674px, 520px" alt="Tumpukan kain brokat gading dan seragam hitam putih emas di dalam rumah jahit" width="1000" height="875" loading="lazy" decoding="async"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="tanya" aria-labelledby="tanya-h">
+    <div class="wrap grid">
+      <div class="span-4">
+        <div class="section-head">
+          <h2 id="tanya-h">Alur kerja &amp; <em>tanya jawab.</em></h2>
+        </div>
+        <ol class="steps-mini">
+          <li><span>01</span>Diskusi model &amp; bahan</li>
+          <li><span>02</span>Pola, ukuran &amp; sampel</li>
+          <li><span>03</span>Produksi, periksa &amp; kirim</li>
+        </ol>
+        <a class="link link--plain" href="#permintaan">Buka formulir permintaan →</a>
+      </div>
+      <div class="span-7 start-6">
+        <div class="acc">
+          <details class="acc__item" name="tanya" open>
+            <summary>Apa saja layanan jahit yang tersedia? <span class="acc__plus" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Jahit custom satuan (kebaya, gamis, batik, setelan acara), konveksi seragam kerja atau komunitas, dan produksi makloon untuk merek sendiri.</p></div>
+          </details>
+          <details class="acc__item" name="tanya">
+            <summary>Apakah menerima pesanan jahit satuan? <span class="acc__plus" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Ya. Potongan dan jahitan mengikuti ukuran badan atau pola yang Anda bawa.</p></div>
+          </details>
+          <details class="acc__item" name="tanya">
+            <summary>Bisa produksi untuk merek atau label sendiri? <span class="acc__plus" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Bisa. Workshop memproduksi busana untuk Bayu Tailor, Zaki Collection, dan Laila Boutiq.</p></div>
+          </details>
+          <details class="acc__item" name="tanya">
+            <summary>Di mana lokasi workshop Zala Priority? <span class="acc__plus" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Di Lingkungan Sukalila RT 11/03, Kelurahan Kepuren, Kecamatan Walantaka, Kota Serang, Banten. Workshop terdaftar di Google Maps sebagai Sukalila Serang Konveksi; tautan peta tersedia di bagian kirim permintaan.</p></div>
+          </details>
+          <details class="acc__item" name="tanya">
+            <summary>Bagaimana cara memulai pesanan atau meminta estimasi? <span class="acc__plus" aria-hidden="true"></span></summary>
+            <div class="acc__body"><p>Isi formulir pesanan di bagian kirim permintaan atau hubungi langsung lewat WhatsApp 0877-7386-4010 dengan jenis busana atau seragam, perkiraan jumlah potong, dan tenggat pengerjaan.</p></div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section order" id="permintaan" aria-labelledby="permintaan-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5 stack-5">
+        <div class="section-head">
+          <h2 id="permintaan-h">Mulai pesanan <em>jahit atau konveksi.</em></h2>
+          <p>Cantumkan jenis busana atau seragam, perkiraan jumlah potong, dan tenggat pengerjaan agar tim workshop bisa menyiapkan estimasi awal.</p>
+        </div>
+        <ul class="contact-list">
+          <li><span class="contact-list__label">WhatsApp</span><a class="link link--plain" href="https://wa.me/6287773864010" target="_blank" rel="noopener noreferrer">0877-7386-4010</a></li>
+          <li><span class="contact-list__label">Instagram</span><a class="contact-list__row link link--plain" href="https://www.instagram.com/teh_tihat/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>@teh_tihat</a></li>
+          <li><span class="contact-list__label">Workshop</span><address class="visit__address">Sukalila Serang Konveksi<br>Lingkungan Sukalila RT 11/03, Kel. Kepuren, Kec. Walantaka, Kota Serang, Banten 42183</address></li>
+          <li><span class="contact-list__label">Jam buka</span><p>Senin–Jumat 08.00–16.00 · Sabtu 08.00–15.00 · Minggu tutup</p></li>
+          <li class="contact-list__map"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><a class="link link--plain" href="https://www.google.com/maps/search/?api=1&amp;query=Sukalila+Serang+Konveksi+Kepuren+Walantaka+Serang" target="_blank" rel="noopener noreferrer">Lihat di Google Maps ↗</a></li>
+        </ul>
+      </div>
+      <div class="span-6 start-7">
+        <div class="form-panel">
+          <form class="form" id="wa-form" novalidate>
+            <div class="field"><label for="f-nama">Nama</label>
+              <input id="f-nama" name="nama" type="text" autocomplete="name" required aria-describedby="f-nama-err">
+              <p class="field__error" id="f-nama-err" hidden>Tulis nama yang akan dihubungi.</p></div>
+            <div class="field field--select"><label for="f-layanan">Jenis layanan</label>
+              <select id="f-layanan" name="layanan">
+                <option>Jahit Custom Satuan</option>
+                <option>Konveksi Seragam &amp; Partai</option>
+                <option>Produksi Makloon Label</option>
+                <option>Konsultasi Lainnya</option>
+              </select></div>
+            <div class="field field--full"><label for="f-detail">Detail pesanan</label>
+              <textarea id="f-detail" name="detail" rows="4" autocomplete="off" required aria-describedby="f-detail-hint f-detail-err"></textarea>
+              <p class="field__hint" id="f-detail-hint">Cantumkan jenis busana/seragam, perkiraan jumlah potong, dan tenggat pengerjaan.</p>
+              <p class="field__error" id="f-detail-err" hidden>Tulis jenis pakaian, jumlah, ukuran, dan tanggal yang dibutuhkan.</p></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Kirim via WhatsApp</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="kontak" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Pesan jahit busana atau seragam.</h2></div>
+        <a class="btn btn--primary" href="#permintaan">Kirim permintaan</a>
+      </div>
+      <div class="close__media"><picture><source media="(max-width: 767px)" srcset="assets/img/close-atelier-phone-sm.webp 600w, assets/img/close-atelier-phone.webp 780w" sizes="600px"><img src="assets/img/close-atelier.webp" alt="Ruang workshop Zala Priority dengan banner mitra, tumpukan busana marun, dan bal kain putih" width="1440" height="560" loading="lazy" decoding="async"></picture></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 footer__col"><h3>Layanan</h3><ul><li><a href="#layanan">Jahit satuan</a></li><li><a href="#layanan">Konveksi seragam</a></li><li><a href="#layanan">Makloon label</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>Kontak</h3><ul><li><a href="https://wa.me/6287773864010" target="_blank" rel="noopener noreferrer">WhatsApp 0877-7386-4010</a></li><li><a href="https://www.instagram.com/teh_tihat/" target="_blank" rel="noopener noreferrer">Instagram @teh_tihat</a></li><li><a href="#permintaan">Formulir pesanan</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>Workshop</h3><ul><li>Lingkungan Sukalila RT 11/03</li><li>Kepuren, Walantaka, Serang 42183</li><li>Senin–Jumat 08.00–16.00, Sabtu 08.00–15.00</li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Sukalila+Serang+Konveksi+Kepuren+Walantaka+Serang" target="_blank" rel="noopener noreferrer">Lihat di Google Maps</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Zala Priority · Sukalila Serang Konveksi · Kepuren, Walantaka, Serang</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module">
+const waForm = document.getElementById('wa-form');
+if (waForm) {
+  const status = waForm.querySelector('[data-form-status]');
+  waForm.addEventListener('submit', e => {
+    if (!waForm.checkValidity()) return;
+    e.preventDefault();
+    const nama = waForm.querySelector('[name="nama"]').value.trim();
+    const layanan = waForm.querySelector('[name="layanan"]').value;
+    const detail = waForm.querySelector('[name="detail"]').value.trim();
+    const pesan = `Halo Zala Priority, saya ${nama}. Saya ingin menanyakan layanan ${layanan}. Detail pesanan: ${detail}`;
+    const url = `https://wa.me/6287773864010?text=${encodeURIComponent(pesan)}`;
+    window.open(url, '_blank', 'noopener,noreferrer');
+    if (status) {
+      status.textContent = 'Membuka WhatsApp… ';
+      const link = document.createElement('a');
+      link.className = 'link link--plain';
+      link.href = url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = 'Buka tautan WhatsApp';
+      status.append(link, ' bila jendela tidak terbuka otomatis.');
+    }
+  });
+}
+</script>
+</body>
+</html>
